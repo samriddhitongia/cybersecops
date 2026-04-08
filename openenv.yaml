@@ -1,0 +1,6 @@
+
+name: cybersecops_elite
+description: Elite multi-agent cybersecurity incident response simulator
+entrypoint: env.environment:CyberSecEnv
+tasks:
+  - multi_attack
